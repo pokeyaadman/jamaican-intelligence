@@ -1,0 +1,124 @@
+{
+  "version": "1.5",
+  "reviewed": "2026-12-23",
+  "decision": "hold",
+  "pull_requests": [
+    {
+      "number": 2,
+      "state": "open",
+      "draft": true,
+      "mergeable": true,
+      "merged": false,
+      "source_url": "https://github.com/pokeyaadman/jamaican-intelligence/pull/2",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "number": 4,
+      "state": "open",
+      "draft": true,
+      "mergeable": true,
+      "merged": false,
+      "source_url": "https://github.com/pokeyaadman/jamaican-intelligence/pull/4",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "number": 6,
+      "state": "open",
+      "draft": true,
+      "mergeable": true,
+      "merged": false,
+      "source_url": "https://github.com/pokeyaadman/jamaican-intelligence/pull/6",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "number": 7,
+      "state": "open",
+      "draft": true,
+      "mergeable": true,
+      "merged": false,
+      "source_url": "https://github.com/pokeyaadman/jamaican-intelligence/pull/7",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "number": 8,
+      "state": "open",
+      "draft": true,
+      "mergeable": true,
+      "merged": false,
+      "source_url": "https://github.com/pokeyaadman/jamaican-intelligence/pull/8",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "number": 9,
+      "state": "open",
+      "draft": true,
+      "mergeable": true,
+      "merged": false,
+      "source_url": "https://github.com/pokeyaadman/jamaican-intelligence/pull/9",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "number": 10,
+      "state": "open",
+      "draft": true,
+      "mergeable": true,
+      "merged": false,
+      "source_url": "https://github.com/pokeyaadman/jamaican-intelligence/pull/10",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "checks": [
+    {
+      "name": "business pilot",
+      "run": 49828489450,
+      "conclusion": "success",
+      "head_sha": "c2e29c344088206e8c797f5432a1a5557c13ce79",
+      "source_url": "https://github.com/pokeyaadman/jamaican-intelligence/actions/runs/49828489450"
+    },
+    {
+      "name": "domain schema",
+      "run": 49828489263,
+      "conclusion": "success",
+      "head_sha": "c2e29c344088206e8c797f5432a1a5557c13ce79",
+      "source_url": "https://github.com/pokeyaadman/jamaican-intelligence/actions/runs/49828489263"
+    },
+    {
+      "name": "dataset beta",
+      "run": 49828489059,
+      "conclusion": "success",
+      "head_sha": "c2e29c344088206e8c797f5432a1a5557c13ce79",
+      "source_url": "https://github.com/pokeyaadman/jamaican-intelligence/actions/runs/49828489059"
+    }
+  ],
+  "gates": {
+    "language": {
+      "status": "hold",
+      "reason": "candidate human review and speech permissions not established"
+    },
+    "culture": {
+      "status": "hold",
+      "reason": "independent corroboration and reuse assessment pending"
+    },
+    "business": {
+      "status": "hold",
+      "reason": "no verified owner-authorized pilot records established"
+    },
+    "privacy": {
+      "status": "hold",
+      "reason": "controller obligations and private intake not confirmed"
+    },
+    "integration": {
+      "status": "hold",
+      "reason": "v1.1 branch lacks open PR; dedicated check unconfirmed; stacked drafts not merged"
+    }
+  },
+  "regulatory_source": {
+    "url": "https://www.oic.gov.jm/",
+    "retrieved": "2026-12-23",
+    "last_reviewed": "2026-12-23",
+    "finding": "Homepage displays temporary pause in current-year controller registration; no reopening date established.",
+    "license": "not assessed; original factual summary",
+    "confidence": "high for displayed notice",
+    "verification": "source checked only"
+  }
+}
