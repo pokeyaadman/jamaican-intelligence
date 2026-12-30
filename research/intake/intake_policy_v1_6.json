@@ -1,0 +1,47 @@
+{
+  "version": "1.6",
+  "mode": "synthetic_only",
+  "live_intake_enabled": false,
+  "public_export_enabled": false,
+  "retention_days_proposed": {
+    "rejected": 30,
+    "pending": 90,
+    "backup": 30
+  },
+  "required_launch_approvals": [
+    "controller_compliance",
+    "privacy_notice",
+    "retention_schedule",
+    "hosting_and_transfer_assessment",
+    "security_review",
+    "withdrawal_drill"
+  ],
+  "source_register": [
+    {
+      "url": "https://oic.gov.jm/",
+      "retrieved": "2026-12-30",
+      "last_reviewed": "2026-12-30",
+      "licence": "all rights reserved; reference only",
+      "confidence": "high",
+      "verification": "official notice checked",
+      "finding": "Registration pause remains displayed."
+    },
+    {
+      "url": "https://oic.gov.jm/press-release/advisory-re-registration-data-controllers-no-adverse-implications-while-system",
+      "retrieved": "2026-12-30",
+      "last_reviewed": "2026-12-30",
+      "licence": "all rights reserved; reference only",
+      "confidence": "high",
+      "verification": "official advisory checked",
+      "finding": "15 March 2026 advisory states Commissioner will not impose liability for processing without registration while portal is offline; not a general exemption."
+    },
+    {
+      "url": "https://oic.gov.jm/page/data-protection-standards",
+      "retrieved": "2026-12-30",
+      "last_reviewed": "2026-12-30",
+      "licence": "all rights reserved; reference only",
+      "confidence": "high",
+      "verification": "official guidance checked"
+    }
+  ]
+}
